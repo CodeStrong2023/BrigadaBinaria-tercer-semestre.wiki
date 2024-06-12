@@ -12,7 +12,7 @@
 <!-- INTEGRANTES-->
 <div align="center">
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
-<img align="right" height="395" width="900" src="https://image.lexica.art/full_webp/50201482-de0e-4dfa-8565-b7bffd33c541"></img>
+<img align="right" height="395" width="800" src="https://image.lexica.art/full_webp/50201482-de0e-4dfa-8565-b7bffd33c541"></img>
 <h4 align="left">INTEGRANTES</h4>
 <p align="left">🔴Angelina Pizzolatto</p>
 <p align="left">🟠Gianella Nahuel</p>
