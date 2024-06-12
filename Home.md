@@ -12,12 +12,19 @@
 <!-- INTEGRANTES-->
 <div align="center">
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
-<img align="right" height="215" width="950"src="https://web.whatsapp.com/21cf0475-9581-48dd-bd64-1ade4bbede53"></img>
+<img align="right" height="395" width="900" src="https://image.lexica.art/full_webp/50201482-de0e-4dfa-8565-b7bffd33c541"></img>
 <h4 align="left">INTEGRANTES</h4>
 <p align="left">🔴Angelina Pizzolatto</p>
 <p align="left">🟠Gianella Nahuel</p>
 <p align="left">🟡Santiago Castro</p>
 <p align="left">🔵Sebastian Betancurth</p>
+<h4 align="left">LENGUAJES</h4>
+<img align="left" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"></img>
+<br><br>
+<img align="left" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"></img>
+<br><br>
+<img align="left" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"></img>
+<br><br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
 </div>
 
