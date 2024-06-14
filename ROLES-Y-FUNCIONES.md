@@ -30,7 +30,7 @@ Tareas
 
 Tareas
 |-----|
-|Mover la issue a in progress (verificar si está bien escrito)|
+|Mover la issue a in progress|
 |Subir la tarea|
 |Mover la issue a Test|
 |Realizar la Pull Request|
