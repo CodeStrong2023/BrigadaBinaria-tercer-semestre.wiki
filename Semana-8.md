@@ -12,3 +12,13 @@ ROLES
 |Sebastian Betancurth -> Desarrollador en Java|
 
 <p>Esta semana se trabajó durante el plazo de 4 días, todos los integrantes lograron cumplir con sus tareas en el plazo y de forma correcta.</p>
+
+<h3>Temario semanal</h3>
+
+<p>Java -> EXCEPCIONES EN JAVA</p>
+<p>Python -> POSTGRESQL Y PYTHON</p>
+<p>JavaScript -> STATIC</p>
+
+<h3>Proyecto</h3>
+<p>El siguiente link permitirá ver el proyecto la semana 8</p>
+<a href="https://github.com/orgs/CodeStrong2023/projects/159" target="_blank">Semana 8</a>
