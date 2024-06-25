@@ -3,3 +3,10 @@
 <h3>ROLES</h3>
 
 <img align="right" height="200" width="400" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/893b2bc7-cba7-4e51-a0f1-ecd490b3d81a"></img>
+
+ROLES
+|-------------------------------|
+|Angelina Pizzolatto -> Scrum Master|
+|Sebastian Betancurth -> Desarrollador en JavaScript|
+|Gianella Nahuel -> Desarrollador en Python |
+|Santiago Castro -> Desarrollador en Java|
