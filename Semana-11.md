@@ -20,5 +20,5 @@ ROLES
 <p>JavaScript -> PRÁCTICAS CON JAVASCRIPT, CSS y HTML</p>
 
 <h3>Proyecto</h3>
-<p>El siguiente link permitirá ver el proyecto la semana 111</p>
+<p>El siguiente link permitirá ver el proyecto la semana 11</p>
 <a href="https://github.com/orgs/CodeStrong2023/projects/198/views/1" target="_blank">Semana 11</a>
