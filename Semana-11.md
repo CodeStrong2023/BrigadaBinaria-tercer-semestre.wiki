@@ -8,14 +8,14 @@ ROLES
 |-------------------------------|
 |Sebastian Betancurth-> Scrum Master|
 |Gianella Nahuel -> Desarrollador en JavaScript|
-|Santiago Castro -> Desarrollador en Python |
+|Santiago Castro -> Desarrollador en Python y Java|
 |Angelina Pizzolatto -> Desarrollador en Java|
 
-<p>Esta semana se trabajó durante el plazo de 2 días, todos los integrantes lograron cumplir con sus tareas en el plazo y de forma correcta.</p>
-
+<p>Esta semana se trabajó durante el plazo de 7 días, todos los integrantes lograron cumplir con sus tareas en el plazo y de forma correcta.</p>
+<p>En esta semana se asignó la clase 12 de Java a Santiago Castro, con el objetivo de no crear un proyecto únicamente para la clase 12 de java.</p>
 <h3>Temario semanal</h3>
 
-<p>Java -> PROYECTO ESTUDIANTES</p>
+<p>Java -> PROYECTO ESTUDIANTES - Parte 1 y 2</p>
 <p>Python -> CAPA DE DATOS - POOL DE CONEXIONES CON PYTHON Y POSTGRESQL</p>
 <p>JavaScript -> PRÁCTICAS CON JAVASCRIPT, CSS y HTML</p>
 
